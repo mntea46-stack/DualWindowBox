@@ -14,8 +14,8 @@ jobs:
 
       - name: Unpack zip
         run: |
-          if [ -f "DualWindowBox.zip" ]; then
-            unzip -o DualWindowBox.zip
+          if [ -f "DualWindowBoxV3.zip" ]; then
+            unzip -o DualWindowBoxV3.zip
           fi
 
       - name: Set up JDK 17
@@ -35,5 +35,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: DualWindowBox-APK
+          name: DualWindowBoxV3-APK
           path: app/build/outputs/apk/debug/*.apk
